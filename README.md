@@ -1,5 +1,9 @@
 # Backtest Engine
 
+[![CI](https://github.com/1r0m3r0/backtest-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/1r0m3r0/backtest-engine/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A modular Python backtesting framework for evaluating trading strategies. Supports customizable entry/exit signals, multiple position sizing methods (fixed fractional, Kelly criterion), commission and slippage modeling, comprehensive performance metrics, and equity curve visualization.
 
 ## Features
@@ -130,6 +134,17 @@ date,open,high,low,close,volume
 2024-01-02,101.2,103.8,100.5,102.7,1800000
 ...
 ```
+
+## Tests
+
+```bash
+pip install -r requirements.txt pytest
+pytest -q
+```
+
+10 pruebas cubren la validez de las señales de las 4 estrategias, la consistencia
+de conteos de operaciones, el efecto de comisión/slippage en un round-trip plano
+y la longitud de la curva de equity. CI corre los tests en Python 3.11 y 3.12.
 
 ## Performance Metrics Explained
 

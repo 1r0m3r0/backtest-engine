@@ -9,6 +9,8 @@ env/
 *.egg-info/
 dist/
 build/
+.pytest_cache/
+.ruff_cache/
 *.csv
 *.png
 .DS_Store
